@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-pin3_access",
+  "title": "アクセスと施術者",
+  "kind": "carousel",
+  "caption": "明大前の整体サロン「ふれすかTOKYO」の場所と、施術者のご紹介です。\n\n施術者：星山桜（はり師・きゅう師・あん摩マッサージ指圧師）\nストレッチ専門店と千葉での実務を経て、開業しました。\n\n東京都世田谷区松原1-46-6\n明大前駅 徒歩5分／代田橋駅 徒歩9分\n10:00〜21:00（日曜休・完全予約制）\nご予約はプロフィールのリンクから。\n\n#ふれすかTOKYO #明大前 #明大前整体 #代田橋 #鍼灸",
+  "publish_at": "2026-12-02T18:00:00+09:00",
+  "dry_run": false,
+  "files": [
+    {
+      "name": "card1.jpg",
+      "sha256": "a2be9ede47ff38d3636429edc1fa0fca189b22b5652e5893e126fb5d207f56e8"
+    },
+    {
+      "name": "card2.jpg",
+      "sha256": "e804cec17ec54610360a4130c2744bde992aee43f4ccb44a23df83b313b3f7a8"
+    },
+    {
+      "name": "card3.jpg",
+      "sha256": "f425466ab9636ce3d851e28dfe00b4ac7c8f3bcfcdd9413bdb48e0c72176f732"
+    },
+    {
+      "name": "card4.jpg",
+      "sha256": "fc541a0566fd0a8a09660ab4066176d84d60232dc71b467edc25e441c9c4d695"
+    },
+    {
+      "name": "card5.jpg",
+      "sha256": "4b611b33f713d32c46dd419c9e1f251458e461c634a61d53094d1ec398e66936"
+    }
+  ]
+}

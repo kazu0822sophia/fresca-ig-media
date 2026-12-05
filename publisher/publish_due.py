@@ -28,7 +28,7 @@ from pathlib import Path
 import requests
 
 LOOKAHEAD = timedelta(minutes=25)  # この先の予約は、時刻まで待ってから公開する（定期実行の遅れに備える）
-GRACE = timedelta(minutes=180)     # これ以上遅れたら公開しない
+GRACE = timedelta(hours=12)        # これ以上遅れたら公開しない（定期実行の間隔が空くため。2026-12-05）
 MAX_ATTEMPTS = 5
 FINAL = ("posted", "error", "missed", "needs_check", "rehearsed")
 JST = timezone(timedelta(hours=9))
@@ -215,7 +215,7 @@ def process(slug):
         return
     if now() - due > GRACE:
         finish(slug, "missed", error="予約時刻から大きく遅れたため公開していません")
-        notify(f"⏰ 公開していません：{item['title']}", f"予定 {due:%m/%d %H:%M} から3時間以上遅れました。", priority=4)
+        notify(f"⏰ 公開していません：{item['title']}", f"予定 {due:%m/%d %H:%M} から12時間以上遅れました。", priority=4)
         return
     wait = (due - now()).total_seconds()
     if wait > 0:

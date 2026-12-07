@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-b_faq",
+  "title": "初めての方からのよくある質問",
+  "kind": "carousel",
+  "caption": "明大前の整体が初めての方へ。予約の前に気になることをまとめました。\n\n・仕事帰りでも大丈夫？\n・お支払いは？\n・予定が変わったら？\n\n初回90分 ¥6,900（税込・カウンセリング約15分込み）。ご予約はプロフィールのリンクから。\n\n📍明大前駅 徒歩5分｜10:00〜21:00（日曜休・完全予約制）\n\n#ふれすかTOKYO #明大前 #明大前整体 #整体初めて #仕事帰り",
+  "publish_at": "2026-12-11T12:05:00+09:00",
+  "dry_run": false,
+  "files": [
+    {
+      "name": "card1.jpg",
+      "sha256": "374ec012b943d0bf70e36638ff8f37dc130a1bb38e17acbbca1b908cf1fcdfad"
+    },
+    {
+      "name": "card2.jpg",
+      "sha256": "4e834cb6de11249764a751994960d3137b87fc5d529b75c281c5539153fae0c3"
+    },
+    {
+      "name": "card3.jpg",
+      "sha256": "ac77a54300fafeddbc152bc79ca9b25c71bffaad16aeaa93cd442e49e5523ed9"
+    },
+    {
+      "name": "card4.jpg",
+      "sha256": "ba4af47773dfa8f591cc1368b984c0de7196b58c12c1b5a736c79cd38c87abce"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-t2_idioms",
+  "title": "ビジネスで使う慣用句、実は身体の言葉だらけ（絵入り）",
+  "kind": "carousel",
+  "caption": "仕事の場面で、よく使う言い回し。\nよく見ると、身体の部位ばかりです。\n\n「首が回らない」「肩の荷が下りる」「腰が重い」\n「足を引っ張る」「耳が痛い」「手が回らない」\n\nあなたが最近よく口にしている言葉は、どれですか？\n\n身体の言葉は、気持ちの状態を表すこともあります。\nあとで見返せるように、保存してください。\n\n※イラストはAI生成のイメージです。\n\n東京・明大前で、働く人の身体のケアをしています。\n\n#ビジネス雑学 #言葉の雑学 #働き方 #ふれすかTOKYO #明大前",
+  "publish_at": "2026-12-15T20:05:00+09:00",
+  "dry_run": false,
+  "files": [
+    {
+      "name": "card1.jpg",
+      "sha256": "ceb839484f40f56b8272b8c12ec96e30c0d70a4177ae5f1aa8da47e75315cd34"
+    },
+    {
+      "name": "card2.jpg",
+      "sha256": "2510d87d4a20b12b3ce66a75ad3c619471bae32d394fa1cd1522c0b50fe55ea3"
+    },
+    {
+      "name": "card3.jpg",
+      "sha256": "533f3f43718f45771dc024815ad8c9fe35936a82476a2a918c2632b301cf1e1e"
+    },
+    {
+      "name": "card4.jpg",
+      "sha256": "ca72173ea053cf17a7634c2c833c4cf1bcf0df9829ac02a12a876a4bf9989ee1"
+    },
+    {
+      "name": "card5.jpg",
+      "sha256": "5eb52b80e592e2c242dc084a49854807901edd756dfa7c1462d8646b53e6c296"
+    },
+    {
+      "name": "card6.jpg",
+      "sha256": "f4013825418b02bae446133c056876558e4df0a7b73d2887b8325b305e67ae2a"
+    },
+    {
+      "name": "card7.jpg",
+      "sha256": "1f0000cc4ead1da9eb18dcf45584c526a9ea69c89fcc720f64565986149f8cbd"
+    },
+    {
+      "name": "card8.jpg",
+      "sha256": "1af3e0277149f51f8a04111db5376379d9eacbc61562ae7bcc64f328e8607f09"
+    }
+  ]
+}

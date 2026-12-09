@@ -139,12 +139,23 @@ def wait_finished(container, tries=120):
     raise RuntimeError("Instagram側の処理がタイムアウト")
 
 
+def create_parent(item, **params):
+    """位置情報（予約時に載せた location_id）があれば付ける。断られたら、なしで作り直す"""
+    uid = os.environ["IG_USER_ID"]
+    if item.get("location_id"):
+        try:
+            return ig("POST", f"{uid}/media", location_id=item["location_id"], **params)
+        except RuntimeError as e:
+            print(f"位置情報を付けられなかったため、なしで作り直します: {str(e)[:200]}")
+    return ig("POST", f"{uid}/media", **params)
+
+
 def create_container(item):
     uid = os.environ["IG_USER_ID"]
     slug = item["slug"]
     if item["kind"] == "reel":
-        made = ig("POST", f"{uid}/media", media_type="REELS", upload_type="resumable", caption=item["caption"],
-                  share_to_feed="true", thumb_offset="1500")
+        made = create_parent(item, media_type="REELS", upload_type="resumable", caption=item["caption"],
+                             share_to_feed="true", thumb_offset="1500")
         cid = made["id"]
         uri = made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}"
         data = (ROOT / "media" / slug / item["files"][0]["name"]).read_bytes()
@@ -161,7 +172,7 @@ def create_container(item):
         cid = ig("POST", f"{uid}/media", image_url=f"{base}/{f['name']}", is_carousel_item="true")["id"]
         wait_finished(cid, 40)
         children.append(cid)
-    cid = ig("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(children), caption=item["caption"])["id"]
+    cid = create_parent(item, media_type="CAROUSEL", children=",".join(children), caption=item["caption"])["id"]
     wait_finished(cid, 40)
     return cid
 
